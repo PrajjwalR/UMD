@@ -241,12 +241,12 @@ export default function App() {
               <h1 className="app__title">User Management</h1>
               <p className="app__subtitle">
                 Manage your team members and their access
-                <span
+                {/* <span
                   className="app__note"
                   title="JSONPlaceholder /users returns 10 real users; we clone them into ~50 demo rows so pagination is visible."
                 >
                   · demo-seeded
-                </span>
+                </span> */}
               </p>
             </div>
           </div>
